@@ -1,0 +1,120 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Owner\\Documents\\ChatGPT\\safe\\WinMiniPrint\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C0EDC06B-D5BA-A9F8-A439-8653290275DC}|WinMiniPrint\\WinMiniPrint.csproj|c:\\users\\owner\\documents\\chatgpt\\safe\\winminiprint\\winminiprint\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{C0EDC06B-D5BA-A9F8-A439-8653290275DC}|WinMiniPrint\\WinMiniPrint.csproj|solutionrelative:winminiprint\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0EDC06B-D5BA-A9F8-A439-8653290275DC}|WinMiniPrint\\WinMiniPrint.csproj|c:\\users\\owner\\documents\\chatgpt\\safe\\winminiprint\\winminiprint\\printerclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0EDC06B-D5BA-A9F8-A439-8653290275DC}|WinMiniPrint\\WinMiniPrint.csproj|solutionrelative:winminiprint\\printerclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0EDC06B-D5BA-A9F8-A439-8653290275DC}|WinMiniPrint\\WinMiniPrint.csproj|c:\\users\\owner\\documents\\chatgpt\\safe\\winminiprint\\winminiprint\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0EDC06B-D5BA-A9F8-A439-8653290275DC}|WinMiniPrint\\WinMiniPrint.csproj|solutionrelative:winminiprint\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0EDC06B-D5BA-A9F8-A439-8653290275DC}|WinMiniPrint\\WinMiniPrint.csproj|c:\\users\\owner\\documents\\chatgpt\\safe\\winminiprint\\license||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C0EDC06B-D5BA-A9F8-A439-8653290275DC}|WinMiniPrint\\WinMiniPrint.csproj|solutionrelative:license||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0EDC06B-D5BA-A9F8-A439-8653290275DC}|WinMiniPrint\\WinMiniPrint.csproj|c:\\users\\owner\\documents\\chatgpt\\safe\\winminiprint\\winminiprint\\photocomposer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0EDC06B-D5BA-A9F8-A439-8653290275DC}|WinMiniPrint\\WinMiniPrint.csproj|solutionrelative:winminiprint\\photocomposer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C0EDC06B-D5BA-A9F8-A439-8653290275DC}|WinMiniPrint\\WinMiniPrint.csproj|c:\\users\\owner\\documents\\chatgpt\\safe\\winminiprint\\winminiprint\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C0EDC06B-D5BA-A9F8-A439-8653290275DC}|WinMiniPrint\\WinMiniPrint.csproj|solutionrelative:winminiprint\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\ChatGPT\\safe\\WinMiniPrint\\WinMiniPrint\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "WinMiniPrint\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\ChatGPT\\safe\\WinMiniPrint\\WinMiniPrint\\AssemblyInfo.cs",
+              "RelativeToolTip": "WinMiniPrint\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:24:01.824Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "LICENSE",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\ChatGPT\\safe\\WinMiniPrint\\LICENSE",
+              "RelativeDocumentMoniker": "LICENSE",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\ChatGPT\\safe\\WinMiniPrint\\LICENSE",
+              "RelativeToolTip": "LICENSE",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-11-28T19:23:50.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PhotoComposer.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\ChatGPT\\safe\\WinMiniPrint\\WinMiniPrint\\PhotoComposer.cs",
+              "RelativeDocumentMoniker": "WinMiniPrint\\PhotoComposer.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\ChatGPT\\safe\\WinMiniPrint\\WinMiniPrint\\PhotoComposer.cs",
+              "RelativeToolTip": "WinMiniPrint\\PhotoComposer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:23:45.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PrinterClient.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\ChatGPT\\safe\\WinMiniPrint\\WinMiniPrint\\PrinterClient.cs",
+              "RelativeDocumentMoniker": "WinMiniPrint\\PrinterClient.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\ChatGPT\\safe\\WinMiniPrint\\WinMiniPrint\\PrinterClient.cs",
+              "RelativeToolTip": "WinMiniPrint\\PrinterClient.cs",
+              "ViewState": "AgIAAJ0AAAAAAAAAAAAiwKkAAABpAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T19:17:14.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\ChatGPT\\safe\\WinMiniPrint\\WinMiniPrint\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "WinMiniPrint\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\ChatGPT\\safe\\WinMiniPrint\\WinMiniPrint\\MainWindow.xaml",
+              "RelativeToolTip": "WinMiniPrint\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-28T17:57:31.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\Owner\\Documents\\ChatGPT\\safe\\WinMiniPrint\\WinMiniPrint\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "WinMiniPrint\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\Owner\\Documents\\ChatGPT\\safe\\WinMiniPrint\\WinMiniPrint\\MainWindow.xaml.cs",
+              "RelativeToolTip": "WinMiniPrint\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-28T17:57:31.304Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
